@@ -1,0 +1,12 @@
+---
+:id: 396383047
+:submitters:
+- :name: NAMAN MOHAN SINGH
+  :email: mohans23@iitk.ac.in
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2026-03-09 07:50:41.910366000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2026-03-09 00:50:41.910366000 Z
+:status: processed
+:score: 60.0
